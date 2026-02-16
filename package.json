@@ -1,0 +1,28 @@
+{
+  "name": "metaextract-tool",
+  "version": "1.0.0",
+  "description": "CLI tool to analyze and strip metadata from images and videos",
+  "type": "module",
+  "bin": {
+    "metaextract": "./bin/metaextract.js"
+  },
+  "scripts": {
+    "start": "node bin/metaextract.js"
+  },
+  "keywords": [
+    "metadata",
+    "exif",
+    "privacy",
+    "gps",
+    "strip",
+    "scrub",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "exifreader": "^4.36.1",
+    "sharp": "^0.34.5"
+  }
+}
